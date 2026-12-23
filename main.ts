@@ -1,0 +1,1 @@
+import g from"fs";let[n]=g.globSync("/input/*"),k=x=>x.split`\t`[1].replace(/\d+/g,m=>m.padStart(99,0));g.writeFileSync(`/output/${n.slice(7,-2)}out`,(g.readFileSync(n)+"").match(/.+/g).sort((a,b,x=k(a))=>x<k(b)?-1:x>k(b)).join`\n`+"\n")
